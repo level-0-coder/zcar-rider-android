@@ -14,14 +14,14 @@ Zcar Rider is the rider-facing Android app for Zcar. Riders can search for picku
 
 ## Tech stack
 
-| Area | Technology |
-| --- | --- |
+| Area | Technology                              |
+| --- |-----------------------------------------|
 | Android app | Kotlin, XML layouts, Android ViewModels |
-| Map rendering | MapLibre |
-| Address search and directions | LocationIQ, Retrofit |
-| Local storage | Room |
-| Driver discovery and ride requests | Firebase Realtime Database, GeoFire |
-| Build | Gradle Wrapper, Android Gradle Plugin |
+| Map rendering | MapLibre                                |
+| Address search and directions | LocationIQ, Retrofit                    |
+| Local storage | Room (SQLite)                           |
+| Driver discovery and ride requests | Firebase Realtime Database, GeoFire     |
+| Build | Gradle Wrapper, Android Gradle Plugin   |
 
 ## Architecture
 
