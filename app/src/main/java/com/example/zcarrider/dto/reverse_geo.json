@@ -1,0 +1,26 @@
+{
+  "place_id": "278367916",
+  "licence": "https://locationiq.com/attribution",
+  "osm_type": "node",
+  "osm_id": "3916613190",
+  "lat": "51.5237629",
+  "lon": "-0.1584743",
+  "display_name": "Sherlock Holmes Museum, 221B, Baker Street, Marylebone, City of Westminster, England, NW1 6XE, United Kingdom",
+  "address": {
+    "name": "Sherlock Holmes Museum",
+    "house_number": "221B",
+    "road": "Baker Street",
+    "suburb": "Marylebone",
+    "city": "City of Westminster",
+    "state": "England",
+    "postcode": "NW1 6XE",
+    "country": "United Kingdom",
+    "country_code": "gb"
+  },
+  "boundingbox": [
+    "51.5237129",
+    "51.5238129",
+    "-0.1585243",
+    "-0.1584243"
+  ]
+}

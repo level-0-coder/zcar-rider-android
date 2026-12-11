@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#F44336</color>
+    <color name="bottomSheetBg">#3C3C3C</color>
+    <color name="selectedItemBg">#805B9CE0</color>
+    <color name="selectedItemOutline">#58B9FF</color>
+    <color name="subTitleColor">#B3FFFFFF</color>
+    <color name="selectedDrawerItemBg">#33000000</color>
+
+    <color name="paleWhite">#BCB2B2</color>
+    <color name="homeBottomSheetBg">#E9E1E1</color>
+    <color name="grey">#868484</color>
+</resources>

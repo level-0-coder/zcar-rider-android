@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".ui.auth.OtpFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="40dp"
+            android:gravity="center">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:id="@+id/otpView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <EditText
+                        android:id="@+id/otp1"
+                        style="@style/OtpBox"
+                        android:importantForAutofill="yes"
+                        android:autofillHints="smsOTPCode"
+                        android:maxLength="6"
+                        android:imeOptions="actionNext" />
+
+                    <EditText
+                        android:id="@+id/otp2"
+                        style="@style/OtpBox"
+                        android:imeOptions="actionNext" />
+
+                    <EditText
+                        android:id="@+id/otp3"
+                        style="@style/OtpBox"
+                        android:imeOptions="actionNext" />
+
+                    <EditText
+                        android:id="@+id/otp4"
+                        style="@style/OtpBox"
+                        android:imeOptions="actionNext" />
+
+                    <EditText
+                        android:id="@+id/otp5"
+                        style="@style/OtpBox"
+                        android:imeOptions="actionNext" />
+
+                    <EditText
+                        android:id="@+id/otp6"
+                        style="@style/OtpBox"
+                        android:imeOptions="actionDone" />
+
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/resendOtpButton"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height"
+                    android:text="Resend Otp in 0s"
+                    android:textColor="@color/selectedItemOutline"
+                    android:textSize="@dimen/button_text_size" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/confirmOtp"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height"
+                    android:layout_marginTop="30dp"
+                    android:backgroundTint="@color/white"
+                    android:foreground="?android:attr/selectableItemBackground"
+                    android:text="CONFIRM OTP"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/button_text_size"
+                    app:cornerRadius="@dimen/button_corner_radius" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+    </ScrollView>
+
+    <include
+        android:id="@+id/loadingScreenLayout"
+        layout="@layout/loading_screen_full" />
+</androidx.constraintlayout.widget.ConstraintLayout>

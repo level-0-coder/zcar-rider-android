@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ZCAR Rider App</string>
+    <string name="nav_drawer_open_desc">Open Navigation Drawer</string>
+    <string name="nav_drawer_close_desc">Close Navigation Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="notification_channel_title">Driver Notifications</string>
+    <string name="notification_channel_description">Send to notifications to drivers on trip updates</string>
+    <string name="google_web_client_id">544673970845-6fsqj9um39i719bhnmmv4qjg4prkdh44.apps.googleusercontent.com</string>
+    <string name="rider_notification_channel">Rider Notification Channel</string>
+    <string name="rider_notifcation_channel_for_foreground_service">Rider Notifcation Channel for foreground service</string>
+</resources>
